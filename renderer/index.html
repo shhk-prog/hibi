@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Hibi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="drag"></div>
+      <div class="brand">
+        <div class="brand-icon">▤</div>
+        <div>
+          <div class="brand-title">日記</div>
+          <div class="brand-sub">Your Every Day</div>
+        </div>
+      </div>
+
+      <div class="side-head">NEW!</div>
+      <button class="side-btn" id="btn-new">✎ New Diary <kbd>⌘N</kbd></button>
+
+      <div class="side-head">CATEGORY</div>
+      <nav>
+        <button class="nav-item" data-view="calendar">▦ Diary</button>
+        <button class="nav-item" data-view="list">☰ 一覧</button>
+        <button class="nav-item" data-view="gallery">▣ Gallery</button>
+      </nav>
+
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="検索（⌘F）" />
+      </div>
+
+      <div class="side-foot">
+        <button class="link-btn" id="btn-import">Notion から取り込む</button>
+        <button class="link-btn" id="btn-root" title="保存先を変更">保存先を変更</button>
+        <div class="root-path" id="root-path"></div>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div class="drag main-drag"></div>
+      <div class="cover"><span>Your Every Day</span></div>
+      <section id="view"></section>
+    </main>
+  </div>
+
+  <div id="modal" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>

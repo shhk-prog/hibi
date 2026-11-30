@@ -1,0 +1,36 @@
+{
+  "name": "hibi",
+  "productName": "Hibi",
+  "version": "0.1.0",
+  "description": "自分用の日記アプリ（Markdown 保存・Obsidian 互換）",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/run.js",
+    "dist": "electron-builder --mac dir",
+    "install-app": "bash scripts/make-app.sh"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "local.saki.hibi",
+    "productName": "Hibi",
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**",
+      "renderer/**"
+    ],
+    "mac": {
+      "category": "public.app-category.lifestyle",
+      "target": [
+        "dir"
+      ],
+      "identity": null
+    }
+  },
+  "author": "saki"
+}
